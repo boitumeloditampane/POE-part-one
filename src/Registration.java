@@ -4,7 +4,7 @@
 
         String username;
         String password;
-        String phoneNo;
+        String phoneNo; 
 
         public boolean checkUsername(String username) {
             return username.contains("_") && username.length() <= 5;
